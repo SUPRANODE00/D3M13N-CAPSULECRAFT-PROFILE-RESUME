@@ -18,3 +18,11 @@ Conceptual architect, artist, and independent developer building browser-based s
 - Statement Architecture Dialects: https://supranode00.github.io/D3M13N-CAPSULECRAFT-STATEMENT-ARCHITECTURE-DIALECTS/
 
 Education paths in progress: Full Sail Game Development · Tiffin University online (Jan 2027 term). Lawful public advocacy assistance sought through official channels — oversight/transparency standards, legal-aid routing, public records, technical review. General information, not legal advice.
+
+![Erik Ivan Rivera — Houston Satanic Council portrait](https://raw.githubusercontent.com/SUPRANODE00/D3M13N-CAPSULECRAFT-PROFILE-RESUME/main/assets/erik-houston-satanic-council.jpg)
+
+![The Satanic Temple Certificate of Membership, personal identifiers redacted](https://raw.githubusercontent.com/SUPRANODE00/D3M13N-CAPSULECRAFT-PROFILE-RESUME/main/assets/satanic-temple-certificate-redacted.jpg)
+
+*The Satanic Temple membership is separate from Church of Satan applicant status; no affiliation is claimed beyond Erik's stated membership. Personal identifiers were redacted before publishing.*
+
+![D3M13N CAPSULECRAFT poster portrait](https://raw.githubusercontent.com/SUPRANODE00/D3M13N-CAPSULECRAFT-PROFILE-RESUME/main/assets/d3m13n-capsulecraft-poster.jpg)

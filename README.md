@@ -15,6 +15,15 @@ Houston, Texas. Public profile website: biography, websites directory, resume, i
 - Statement Architecture Dialects: https://supranode00.github.io/D3M13N-CAPSULECRAFT-STATEMENT-ARCHITECTURE-DIALECTS/
 - GitHub: https://github.com/SUPRANODE00
 
+## Gallery
+![Erik Ivan Rivera — Houston Satanic Council portrait](assets/erik-houston-satanic-council.jpg)
+
+![The Satanic Temple Certificate of Membership, personal identifiers redacted](assets/satanic-temple-certificate-redacted.jpg)
+
+*The Satanic Temple membership is separate from Church of Satan applicant status; no affiliation is claimed beyond Erik's stated membership. Personal identifiers were redacted before publishing.*
+
+![D3M13N CAPSULECRAFT poster portrait](assets/d3m13n-capsulecraft-poster.jpg)
+
 ## Documents
 - [RESUME.md](RESUME.md) · [INTERVIEW.md](INTERVIEW.md) · [PRIORITY-ADVOCACY.md](PRIORITY-ADVOCACY.md) · [SPONSORS.md](SPONSORS.md)
 
